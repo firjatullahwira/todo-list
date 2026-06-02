@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #eef2f6; /* Warna latar belakang dashboard yang solid */
+    color: #1e293b;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Container bergaya Dashboard Card */
+.container {
+    width: 100%;
+    max-width: 1000px;
+    background: #ffffff;
+    padding: 0; /* Padding diatur per bagian agar lebih padat */
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+}
+
+/* Bagian Header Dalam Container */
+.container > div:first-child {
+    background-color: #1e293b;
+    color: #ffffff;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 14px;
+}
+
+.container > div:first-child b {
+    color: #38bdf8;
+    margin-left: 5px;
+}
+
+h2 {
+    padding: 30px 30px 10px;
+    font-weight: 700;
+    color: #0f172a;
+    font-size: 24px;
+    border-bottom: 2px solid #f1f5f9;
+    margin-bottom: 20px;
+}
+
+/* Area Konten Utama */
+.btn-tambah, form {
+    margin: 0 30px 20px;
+}
+
+/* Styling Tombol Standar Industri */
+a, button {
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 14px;
+    transition: all 0.2s ease-in-out;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+.btn-tambah { background: #2563eb; color: #fff; box-shadow: 0 2px 4px rgba(37, 99, 235, 0.3); }
+.btn-edit { background: #f59e0b; color: #fff; padding: 6px 12px; font-size: 13px; }
+.btn-hapus { background: #ef4444; color: #fff; padding: 6px 12px; font-size: 13px; }
+.btn-detail { background: #10b981; color: #fff; padding: 6px 12px; font-size: 13px; }
+
+/* Tombol Batal & Logout */
+a[style*="gray"] { background: #64748b !important; color: white !important; }
+a[href*="logout"] { background: #ef4444 !important; border: 1px solid #ef4444; }
+
+a:hover, button:hover {
+    filter: brightness(110%);
+    transform: translateY(-1px);
+}
+
+/* Tabel Data Tebal & Rapi */
+table {
+    width: calc(100% - 60px);
+    margin: 0 30px 30px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #1b4f93;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: #e6e4e2;
+    color: #475569;
+    padding: 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+td {
+    padding: 16px;
+    vertical-align: middle;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: 14px;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover {
+    background-color: #0e189d;
+}
+
+/* Form Input Padat */
+form {
+    padding: 20px;
+    background: #faf9fa;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px 16px;
+    margin: 8px 0 20px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    font-family: inherit;
+    font-size: 14px;
+    background-color: #ffffff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
